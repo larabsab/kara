@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Estante da Kara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,400&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topo">
+    <p class="kicker">uma estante só sua</p>
+    <h1>Estante da <span>Kara</span></h1>
+    <nav class="filtros" aria-label="Filtrar prateleiras">
+      <button class="chip ativo" data-filtro="todas">Tudo</button>
+      <button class="chip" data-filtro="artistas">Artistas</button>
+      <button class="chip" data-filtro="series">Séries</button>
+      <button class="chip" data-filtro="clasicos">Clássicos e musicais</button>
+      <button class="chip" data-filtro="vibes">Vibes</button>
+    </nav>
+  </header>
+
+  <main id="estante"></main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="cartao" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+      <button class="fechar" id="fechar" aria-label="Fechar">×</button>
+      <p class="modal-tipo" id="modal-tipo"></p>
+      <h2 id="modal-titulo"></h2>
+      <p id="modal-nota"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>feito com carinho</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
